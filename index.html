@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To-Do List</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="container">
+
+<header>
+
+<h1>
+To-Do List
+<img src="images/icon.png" alt="">
+</h1>
+
+<button id="themeBtn">🌙</button>
+
+</header>
+
+<div class="stats">
+
+<div class="card">
+<h3>Total</h3>
+<p id="total">0</p>
+</div>
+
+<div class="card">
+<h3>Completed</h3>
+<p id="completed">0</p>
+</div>
+
+<div class="card">
+<h3>Pending</h3>
+<p id="pending">0</p>
+</div>
+
+</div>
+
+<div class="progress-container">
+
+<div class="progress-bar">
+<div id="progress"></div>
+</div>
+
+<p id="progressText">0% Completed</p>
+
+</div>
+
+<div class="input-section">
+
+<input
+type="text"
+id="taskInput"
+placeholder="Add New Task">
+
+<input
+type="date"
+id="dueDate">
+
+<button onclick="addTask()">
+Add Task
+</button>
+
+<button onclick="clearAll()">
+Clear All
+</button>
+
+</div>
+
+<input
+type="text"
+id="searchInput"
+placeholder="🔍 Search Tasks">
+
+<p id="emptyMessage">
+🚀 No Tasks Added Yet
+</p>
+
+<ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
